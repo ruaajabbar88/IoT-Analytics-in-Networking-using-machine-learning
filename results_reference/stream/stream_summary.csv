@@ -1,0 +1,17 @@
+Task,Stream,Strategy,Base_model,Prequential_Accuracy,Prequential_F1_macro,Worst_chunk_accuracy,Retrains,Total_train_time_s,Initial_window,Stream_length
+binary,time,Static,HistGB (LightGBM-style),0.117091,0.104818,0.000000,0,0.499654,27000,195860
+binary,time,Periodic,HistGB (LightGBM-style),0.903346,0.474609,0.000000,8,18.059206,27000,195860
+binary,time,Drift-triggered (DDM),HistGB (LightGBM-style),0.972095,0.492925,0.274000,44,45.422093,27000,195860
+binary,time,Online SGD,SGD (log-loss),0.981274,0.495274,0.216000,0,0.169957,27000,195860
+binary,scenario,Static,HistGB (LightGBM-style),0.985471,0.968718,0.972000,0,1.331065,20000,195860
+binary,scenario,Periodic,HistGB (LightGBM-style),0.986978,0.971926,0.976000,8,17.678722,20000,195860
+binary,scenario,Drift-triggered (DDM),HistGB (LightGBM-style),0.985471,0.968718,0.972000,0,1.241767,20000,195860
+binary,scenario,Online SGD,SGD (log-loss),0.954202,0.901624,0.914000,0,0.158004,20000,195860
+category,time,Static,HistGB (LightGBM-style),0.117091,0.198858,0.000000,0,0.514152,27000,195860
+category,time,Periodic,HistGB (LightGBM-style),0.676057,0.420524,0.000000,8,72.478680,27000,195860
+category,time,Drift-triggered (DDM),HistGB (LightGBM-style),0.828213,0.600439,0.091000,50,235.459845,27000,195860
+category,time,Online SGD,SGD (log-loss),0.979060,0.777735,0.186000,0,0.502083,27000,195860
+category,scenario,Static,HistGB (LightGBM-style),0.205101,0.298882,0.136000,0,3.042409,20000,195860
+category,scenario,Periodic,HistGB (LightGBM-style),0.835403,0.732657,0.174000,8,68.802582,20000,195860
+category,scenario,Drift-triggered (DDM),HistGB (LightGBM-style),0.804924,0.729252,0.180000,2,10.713329,20000,195860
+category,scenario,Online SGD,SGD (log-loss),0.835545,0.664640,0.682000,0,0.511819,20000,195860

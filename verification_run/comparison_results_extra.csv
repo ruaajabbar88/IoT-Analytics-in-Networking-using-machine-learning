@@ -1,0 +1,251 @@
+file,row,column,stored,rerun,diff,status
+e1_balancing,0,Accuracy,0.987627,0.987627,0.0,OK
+e1_balancing,1,Accuracy,0.987559,0.987559,0.0,OK
+e1_balancing,2,Accuracy,0.983219,0.983219,0.0,OK
+e1_balancing,3,Accuracy,0.979016,0.979016,0.0,OK
+e1_balancing,4,Accuracy,0.893546,0.893546,0.0,OK
+e1_balancing,5,Accuracy,0.891317,0.891317,0.0,OK
+e1_balancing,6,Accuracy,0.874315,0.874315,0.0,OK
+e1_balancing,7,Accuracy,0.864325,0.864325,0.0,OK
+e1_balancing,0,F1_macro,0.973238,0.973238,0.0,OK
+e1_balancing,1,F1_macro,0.973192,0.973192,0.0,OK
+e1_balancing,2,F1_macro,0.964477,0.964477,0.0,OK
+e1_balancing,3,F1_macro,0.956496,0.956496,0.0,OK
+e1_balancing,4,F1_macro,0.763001,0.763001,0.0,OK
+e1_balancing,5,F1_macro,0.776916,0.776916,0.0,OK
+e1_balancing,6,F1_macro,0.785587,0.785587,0.0,OK
+e1_balancing,7,F1_macro,0.778996,0.778996,0.0,OK
+e1_balancing,0,MCC,0.946915,0.946915,0.0,OK
+e1_balancing,1,MCC,0.946684,0.946684,0.0,OK
+e1_balancing,2,MCC,0.928954,0.928954,0.0,OK
+e1_balancing,3,MCC,0.913362,0.913362,0.0,OK
+e1_balancing,4,MCC,0.804311,0.804311,0.0,OK
+e1_balancing,5,MCC,0.804911,0.804911,0.0,OK
+e1_balancing,6,MCC,0.79347,0.79347,0.0,OK
+e1_balancing,7,MCC,0.78388,0.78388,0.0,OK
+e1_balancing,0,Min_class_recall,0.929246,0.929246,0.0,OK
+e1_balancing,1,Min_class_recall,0.93335,0.93335,0.0,OK
+e1_balancing,2,Min_class_recall,0.938324,0.938324,0.0,OK
+e1_balancing,3,Min_class_recall,0.948147,0.948147,0.0,OK
+e1_balancing,4,Min_class_recall,0.282723,0.282723,0.0,OK
+e1_balancing,5,Min_class_recall,0.386126,0.386126,0.0,OK
+e1_balancing,6,Min_class_recall,0.668848,0.668848,0.0,OK
+e1_balancing,7,Min_class_recall,0.700589,0.700589,0.0,OK
+e1_balancing,0,False_Alarm_Rate,0.070754,0.070754,0.0,OK
+e1_balancing,1,False_Alarm_Rate,0.06665,0.06665,0.0,OK
+e1_balancing,2,False_Alarm_Rate,0.061676,0.061676,0.0,OK
+e1_balancing,3,False_Alarm_Rate,0.051853,0.051853,0.0,OK
+e1_balancing,4,False_Alarm_Rate,0.067396,0.067396,0.0,OK
+e1_balancing,5,False_Alarm_Rate,0.069137,0.069137,0.0,OK
+e1_balancing,6,False_Alarm_Rate,0.069759,0.069759,0.0,OK
+e1_balancing,7,False_Alarm_Rate,0.067521,0.067521,0.0,OK
+e1_balancing,0,Detection_Rate,0.996885,0.996885,0.0,OK
+e1_balancing,1,Detection_Rate,0.996155,0.996155,0.0,OK
+e1_balancing,2,Detection_Rate,0.990338,0.990338,0.0,OK
+e1_balancing,3,Detection_Rate,0.98391,0.98391,0.0,OK
+e1_balancing,4,Detection_Rate,0.994459,0.994459,0.0,OK
+e1_balancing,5,Detection_Rate,0.996333,0.996333,0.0,OK
+e1_balancing,6,Detection_Rate,0.995465,0.995465,0.0,OK
+e1_balancing,7,Detection_Rate,0.995445,0.995445,0.0,OK
+e1_balancing,0,Recall[Anomaly],0.996885,0.996885,0.0,OK
+e1_balancing,1,Recall[Anomaly],0.996155,0.996155,0.0,OK
+e1_balancing,2,Recall[Anomaly],0.990338,0.990338,0.0,OK
+e1_balancing,3,Recall[Anomaly],0.98391,0.98391,0.0,OK
+e1_balancing,4,Recall[Anomaly],,,,OK
+e1_balancing,5,Recall[Anomaly],,,,OK
+e1_balancing,6,Recall[Anomaly],,,,OK
+e1_balancing,7,Recall[Anomaly],,,,OK
+e1_balancing,0,Recall[Normal],0.929246,0.929246,0.0,OK
+e1_balancing,1,Recall[Normal],0.93335,0.93335,0.0,OK
+e1_balancing,2,Recall[Normal],0.938324,0.938324,0.0,OK
+e1_balancing,3,Recall[Normal],0.948147,0.948147,0.0,OK
+e1_balancing,4,Recall[Normal],0.932604,0.932604,0.0,OK
+e1_balancing,5,Recall[Normal],0.930863,0.930863,0.0,OK
+e1_balancing,6,Recall[Normal],0.930241,0.930241,0.0,OK
+e1_balancing,7,Recall[Normal],0.932479,0.932479,0.0,OK
+e1_balancing,0,Recall[DoS],,,,OK
+e1_balancing,1,Recall[DoS],,,,OK
+e1_balancing,2,Recall[DoS],,,,OK
+e1_balancing,3,Recall[DoS],,,,OK
+e1_balancing,4,Recall[DoS],0.997524,0.997524,0.0,OK
+e1_balancing,5,Recall[DoS],0.997524,0.997524,0.0,OK
+e1_balancing,6,Recall[DoS],0.997524,0.997524,0.0,OK
+e1_balancing,7,Recall[DoS],0.997524,0.997524,0.0,OK
+e1_balancing,0,Recall[MITM ARP Spoofing],,,,OK
+e1_balancing,1,Recall[MITM ARP Spoofing],,,,OK
+e1_balancing,2,Recall[MITM ARP Spoofing],,,,OK
+e1_balancing,3,Recall[MITM ARP Spoofing],,,,OK
+e1_balancing,4,Recall[MITM ARP Spoofing],0.282723,0.282723,0.0,OK
+e1_balancing,5,Recall[MITM ARP Spoofing],0.386126,0.386126,0.0,OK
+e1_balancing,6,Recall[MITM ARP Spoofing],0.668848,0.668848,0.0,OK
+e1_balancing,7,Recall[MITM ARP Spoofing],0.700589,0.700589,0.0,OK
+e1_balancing,0,Recall[Mirai],,,,OK
+e1_balancing,1,Recall[Mirai],,,,OK
+e1_balancing,2,Recall[Mirai],,,,OK
+e1_balancing,3,Recall[Mirai],,,,OK
+e1_balancing,4,Recall[Mirai],0.951055,0.951055,0.0,OK
+e1_balancing,5,Recall[Mirai],0.93236,0.93236,0.0,OK
+e1_balancing,6,Recall[Mirai],0.879128,0.879128,0.0,OK
+e1_balancing,7,Recall[Mirai],0.859209,0.859209,0.0,OK
+e1_balancing,0,Recall[Scan],,,,OK
+e1_balancing,1,Recall[Scan],,,,OK
+e1_balancing,2,Recall[Scan],,,,OK
+e1_balancing,3,Recall[Scan],,,,OK
+e1_balancing,4,Recall[Scan],0.588148,0.588148,0.0,OK
+e1_balancing,5,Recall[Scan],0.654568,0.654568,0.0,OK
+e1_balancing,6,Recall[Scan],0.689383,0.689383,0.0,OK
+e1_balancing,7,Recall[Scan],0.700741,0.700741,0.0,OK
+e2_grouped_split,0,Test_size,58758.0,58758.0,0.0,OK
+e2_grouped_split,1,Test_size,58710.0,58710.0,0.0,OK
+e2_grouped_split,2,Test_size,58758.0,58758.0,0.0,OK
+e2_grouped_split,3,Test_size,58930.0,58930.0,0.0,OK
+e2_grouped_split,4,Test_size,58758.0,58758.0,0.0,OK
+e2_grouped_split,5,Test_size,58685.0,58685.0,0.0,OK
+e2_grouped_split,0,Test_vectors_seen_in_training,0.286429,0.286429,0.0,OK
+e2_grouped_split,1,Test_vectors_seen_in_training,0.0,0.0,0.0,OK
+e2_grouped_split,2,Test_vectors_seen_in_training,0.286497,0.286497,0.0,OK
+e2_grouped_split,3,Test_vectors_seen_in_training,0.0,0.0,0.0,OK
+e2_grouped_split,4,Test_vectors_seen_in_training,0.288182,0.288182,0.0,OK
+e2_grouped_split,5,Test_vectors_seen_in_training,0.0,0.0,0.0,OK
+e2_grouped_split,0,Accuracy,0.987559,0.987559,0.0,OK
+e2_grouped_split,1,Accuracy,0.987821,0.987821,0.0,OK
+e2_grouped_split,2,Accuracy,0.891317,0.891317,0.0,OK
+e2_grouped_split,3,Accuracy,0.895622,0.895622,0.0,OK
+e2_grouped_split,4,Accuracy,0.665901,0.665901,0.0,OK
+e2_grouped_split,5,Accuracy,0.725092,0.725092,0.0,OK
+e2_grouped_split,0,F1_macro,0.973192,0.973192,0.0,OK
+e2_grouped_split,1,F1_macro,0.973806,0.973806,0.0,OK
+e2_grouped_split,2,F1_macro,0.776916,0.776916,0.0,OK
+e2_grouped_split,3,F1_macro,0.78998,0.78998,0.0,OK
+e2_grouped_split,4,F1_macro,0.523864,0.523864,0.0,OK
+e2_grouped_split,5,F1_macro,0.607452,0.607452,0.0,OK
+e2_grouped_split,0,MCC,0.946684,0.946684,0.0,OK
+e2_grouped_split,1,MCC,0.947695,0.947695,0.0,OK
+e2_grouped_split,2,MCC,0.804911,0.804911,0.0,OK
+e2_grouped_split,3,MCC,0.81414,0.81414,0.0,OK
+e2_grouped_split,4,MCC,0.598309,0.598309,0.0,OK
+e2_grouped_split,5,MCC,0.67261,0.67261,0.0,OK
+e2_grouped_split,0,Min_class_recall,0.93335,0.93335,0.0,OK
+e2_grouped_split,1,Min_class_recall,0.943929,0.943929,0.0,OK
+e2_grouped_split,2,Min_class_recall,0.386126,0.386126,0.0,OK
+e2_grouped_split,3,Min_class_recall,0.419628,0.419628,0.0,OK
+e2_grouped_split,4,Min_class_recall,0.126915,0.126915,0.0,OK
+e2_grouped_split,5,Min_class_recall,0.376782,0.376782,0.0,OK
+e2_grouped_split,0,False_Alarm_Rate,0.06665,0.06665,0.0,OK
+e2_grouped_split,1,False_Alarm_Rate,0.056071,0.056071,0.0,OK
+e2_grouped_split,2,False_Alarm_Rate,0.069137,0.069137,0.0,OK
+e2_grouped_split,3,False_Alarm_Rate,0.0656,0.0656,0.0,OK
+e2_grouped_split,4,False_Alarm_Rate,0.069013,0.069013,0.0,OK
+e2_grouped_split,5,False_Alarm_Rate,0.063342,0.063342,0.0,OK
+e2_grouped_split,0,Detection_Rate,0.996155,0.996155,0.0,OK
+e2_grouped_split,1,Detection_Rate,0.994718,0.994718,0.0,OK
+e2_grouped_split,2,Detection_Rate,0.996333,0.996333,0.0,OK
+e2_grouped_split,3,Detection_Rate,0.996442,0.996442,0.0,OK
+e2_grouped_split,4,Detection_Rate,0.993966,0.993966,0.0,OK
+e2_grouped_split,5,Detection_Rate,0.995322,0.995322,0.0,OK
+e2_grouped_split,0,Recall[Anomaly],0.996155,0.996155,0.0,OK
+e2_grouped_split,1,Recall[Anomaly],0.994718,0.994718,0.0,OK
+e2_grouped_split,2,Recall[Anomaly],,,,OK
+e2_grouped_split,3,Recall[Anomaly],,,,OK
+e2_grouped_split,4,Recall[Anomaly],,,,OK
+e2_grouped_split,5,Recall[Anomaly],,,,OK
+e2_grouped_split,0,Recall[Normal],0.93335,0.93335,0.0,OK
+e2_grouped_split,1,Recall[Normal],0.943929,0.943929,0.0,OK
+e2_grouped_split,2,Recall[Normal],0.930863,0.930863,0.0,OK
+e2_grouped_split,3,Recall[Normal],0.9344,0.9344,0.0,OK
+e2_grouped_split,4,Recall[Normal],0.930987,0.930987,0.0,OK
+e2_grouped_split,5,Recall[Normal],0.936658,0.936658,0.0,OK
+e2_grouped_split,0,Recall[DoS],,,,OK
+e2_grouped_split,1,Recall[DoS],,,,OK
+e2_grouped_split,2,Recall[DoS],0.997524,0.997524,0.0,OK
+e2_grouped_split,3,Recall[DoS],0.998204,0.998204,0.0,OK
+e2_grouped_split,4,Recall[DoS],,,,OK
+e2_grouped_split,5,Recall[DoS],,,,OK
+e2_grouped_split,0,Recall[MITM ARP Spoofing],,,,OK
+e2_grouped_split,1,Recall[MITM ARP Spoofing],,,,OK
+e2_grouped_split,2,Recall[MITM ARP Spoofing],0.386126,0.386126,0.0,OK
+e2_grouped_split,3,Recall[MITM ARP Spoofing],0.419628,0.419628,0.0,OK
+e2_grouped_split,4,Recall[MITM ARP Spoofing],0.395615,0.395615,0.0,OK
+e2_grouped_split,5,Recall[MITM ARP Spoofing],0.439065,0.439065,0.0,OK
+e2_grouped_split,0,Recall[Mirai],,,,OK
+e2_grouped_split,1,Recall[Mirai],,,,OK
+e2_grouped_split,2,Recall[Mirai],0.93236,0.93236,0.0,OK
+e2_grouped_split,3,Recall[Mirai],0.92996,0.92996,0.0,OK
+e2_grouped_split,4,Recall[Mirai],,,,OK
+e2_grouped_split,5,Recall[Mirai],,,,OK
+e2_grouped_split,0,Recall[Scan],,,,OK
+e2_grouped_split,1,Recall[Scan],,,,OK
+e2_grouped_split,2,Recall[Scan],0.654568,0.654568,0.0,OK
+e2_grouped_split,3,Recall[Scan],0.705607,0.705607,0.0,OK
+e2_grouped_split,4,Recall[Scan],,,,OK
+e2_grouped_split,5,Recall[Scan],,,,OK
+e2_grouped_split,0,Recall[DoS-Synflooding],,,,OK
+e2_grouped_split,1,Recall[DoS-Synflooding],,,,OK
+e2_grouped_split,2,Recall[DoS-Synflooding],,,,OK
+e2_grouped_split,3,Recall[DoS-Synflooding],,,,OK
+e2_grouped_split,4,Recall[DoS-Synflooding],0.997524,0.997524,0.0,OK
+e2_grouped_split,5,Recall[DoS-Synflooding],0.997673,0.997673,0.0,OK
+e2_grouped_split,0,Recall[Mirai-Ackflooding],,,,OK
+e2_grouped_split,1,Recall[Mirai-Ackflooding],,,,OK
+e2_grouped_split,2,Recall[Mirai-Ackflooding],,,,OK
+e2_grouped_split,3,Recall[Mirai-Ackflooding],,,,OK
+e2_grouped_split,4,Recall[Mirai-Ackflooding],0.126915,0.126915,0.0,OK
+e2_grouped_split,5,Recall[Mirai-Ackflooding],0.413345,0.413345,0.0,OK
+e2_grouped_split,0,Recall[Mirai-HTTP Flooding],,,,OK
+e2_grouped_split,1,Recall[Mirai-HTTP Flooding],,,,OK
+e2_grouped_split,2,Recall[Mirai-HTTP Flooding],,,,OK
+e2_grouped_split,3,Recall[Mirai-HTTP Flooding],,,,OK
+e2_grouped_split,4,Recall[Mirai-HTTP Flooding],0.130425,0.130425,0.0,OK
+e2_grouped_split,5,Recall[Mirai-HTTP Flooding],0.404955,0.404955,0.0,OK
+e2_grouped_split,0,Recall[Mirai-Hostbruteforceg],,,,OK
+e2_grouped_split,1,Recall[Mirai-Hostbruteforceg],,,,OK
+e2_grouped_split,2,Recall[Mirai-Hostbruteforceg],,,,OK
+e2_grouped_split,3,Recall[Mirai-Hostbruteforceg],,,,OK
+e2_grouped_split,4,Recall[Mirai-Hostbruteforceg],0.740908,0.740908,0.0,OK
+e2_grouped_split,5,Recall[Mirai-Hostbruteforceg],0.766459,0.766459,0.0,OK
+e2_grouped_split,0,Recall[Mirai-UDP Flooding],,,,OK
+e2_grouped_split,1,Recall[Mirai-UDP Flooding],,,,OK
+e2_grouped_split,2,Recall[Mirai-UDP Flooding],,,,OK
+e2_grouped_split,3,Recall[Mirai-UDP Flooding],,,,OK
+e2_grouped_split,4,Recall[Mirai-UDP Flooding],0.773416,0.773416,0.0,OK
+e2_grouped_split,5,Recall[Mirai-UDP Flooding],0.787491,0.787491,0.0,OK
+e2_grouped_split,0,Recall[Scan Hostport],,,,OK
+e2_grouped_split,1,Recall[Scan Hostport],,,,OK
+e2_grouped_split,2,Recall[Scan Hostport],,,,OK
+e2_grouped_split,3,Recall[Scan Hostport],,,,OK
+e2_grouped_split,4,Recall[Scan Hostport],0.300344,0.300344,0.0,OK
+e2_grouped_split,5,Recall[Scan Hostport],0.376782,0.376782,0.0,OK
+e2_grouped_split,0,Recall[Scan Port OS],,,,OK
+e2_grouped_split,1,Recall[Scan Port OS],,,,OK
+e2_grouped_split,2,Recall[Scan Port OS],,,,OK
+e2_grouped_split,3,Recall[Scan Port OS],,,,OK
+e2_grouped_split,4,Recall[Scan Port OS],0.327938,0.327938,0.0,OK
+e2_grouped_split,5,Recall[Scan Port OS],0.416218,0.416218,0.0,OK
+e3_ddm_sensitivity,0,Warning_sigma,1.5,1.5,0.0,OK
+e3_ddm_sensitivity,1,Warning_sigma,2.0,2.0,0.0,OK
+e3_ddm_sensitivity,2,Warning_sigma,2.5,2.5,0.0,OK
+e3_ddm_sensitivity,3,Warning_sigma,3.0,3.0,0.0,OK
+e3_ddm_sensitivity,0,Drift_sigma,2.5,2.5,0.0,OK
+e3_ddm_sensitivity,1,Drift_sigma,3.0,3.0,0.0,OK
+e3_ddm_sensitivity,2,Drift_sigma,3.5,3.5,0.0,OK
+e3_ddm_sensitivity,3,Drift_sigma,4.0,4.0,0.0,OK
+e3_ddm_sensitivity,0,Prequential_Accuracy,0.736563,0.736563,0.0,OK
+e3_ddm_sensitivity,1,Prequential_Accuracy,0.736563,0.736563,0.0,OK
+e3_ddm_sensitivity,2,Prequential_Accuracy,0.749278,0.749278,0.0,OK
+e3_ddm_sensitivity,3,Prequential_Accuracy,0.749278,0.749278,0.0,OK
+e3_ddm_sensitivity,0,Prequential_F1_macro,0.691607,0.691607,0.0,OK
+e3_ddm_sensitivity,1,Prequential_F1_macro,0.691607,0.691607,0.0,OK
+e3_ddm_sensitivity,2,Prequential_F1_macro,0.593446,0.593446,0.0,OK
+e3_ddm_sensitivity,3,Prequential_F1_macro,0.593446,0.593446,0.0,OK
+e3_ddm_sensitivity,0,Retrains,3.0,3.0,0.0,OK
+e3_ddm_sensitivity,1,Retrains,3.0,3.0,0.0,OK
+e3_ddm_sensitivity,2,Retrains,1.0,1.0,0.0,OK
+e3_ddm_sensitivity,3,Retrains,1.0,1.0,0.0,OK
+e3_ddm_sensitivity,0,Delay_flows[Mirai],104.0,104.0,0.0,OK
+e3_ddm_sensitivity,1,Delay_flows[Mirai],104.0,104.0,0.0,OK
+e3_ddm_sensitivity,2,Delay_flows[Mirai],1104.0,1104.0,0.0,OK
+e3_ddm_sensitivity,3,Delay_flows[Mirai],1104.0,1104.0,0.0,OK
+e3_ddm_sensitivity,0,Delay_flows[Scan],9359.0,9359.0,0.0,OK
+e3_ddm_sensitivity,1,Delay_flows[Scan],9359.0,9359.0,0.0,OK
+e3_ddm_sensitivity,2,Delay_flows[Scan],,,,OK
+e3_ddm_sensitivity,3,Delay_flows[Scan],,,,OK

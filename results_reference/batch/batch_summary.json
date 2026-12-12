@@ -1,0 +1,66 @@
+{
+  "binary": {
+    "classes": [
+      "Anomaly",
+      "Normal"
+    ],
+    "sizes": {
+      "n_train": 137102,
+      "n_test": 58758
+    },
+    "mcnemar_best_vs_second": {
+      "n01": 306,
+      "n10": 157,
+      "chi2": 47.30885529157668,
+      "p_value": 6.06376577628615e-12,
+      "model_A": "HistGB (LightGBM-style)",
+      "model_B": "DecisionTree"
+    }
+  },
+  "category": {
+    "classes": [
+      "DoS",
+      "MITM ARP Spoofing",
+      "Mirai",
+      "Normal",
+      "Scan"
+    ],
+    "sizes": {
+      "n_train": 137102,
+      "n_test": 58758
+    },
+    "mcnemar_best_vs_second": {
+      "n01": 5251,
+      "n10": 1838,
+      "chi2": 1642.226548173226,
+      "p_value": 0.0,
+      "model_A": "HistGB (LightGBM-style)",
+      "model_B": "MLP"
+    }
+  },
+  "subcategory": {
+    "classes": [
+      "DoS-Synflooding",
+      "MITM ARP Spoofing",
+      "Mirai-Ackflooding",
+      "Mirai-HTTP Flooding",
+      "Mirai-Hostbruteforceg",
+      "Mirai-UDP Flooding",
+      "Normal",
+      "Scan Hostport",
+      "Scan Port OS"
+    ],
+    "sizes": {
+      "n_train": 137102,
+      "n_test": 58758
+    },
+    "mcnemar_best_vs_second": {
+      "n01": 4613,
+      "n10": 4474,
+      "chi2": 2.095741168702542,
+      "p_value": 0.14771006551427115,
+      "model_A": "MLP",
+      "model_B": "KNN"
+    }
+  }
+}
