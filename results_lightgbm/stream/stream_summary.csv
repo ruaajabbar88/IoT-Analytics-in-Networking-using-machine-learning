@@ -1,0 +1,17 @@
+Task,Stream,Strategy,Base_model,Prequential_Accuracy,Prequential_F1_macro,Worst_chunk_accuracy,Retrains,Total_train_time_s,Initial_window,Stream_length
+binary,time,Static,LightGBM,0.118755,0.106149,0.000000,0,0.807176,27000,195860
+binary,time,Periodic,LightGBM,0.901907,0.474212,0.000000,8,31.697889,27000,195860
+binary,time,Drift-triggered (DDM),LightGBM,0.974245,0.493477,0.274000,37,58.633654,27000,195860
+binary,time,Online SGD,SGD (log-loss),0.981316,0.495285,0.216000,0,0.377579,27000,195860
+binary,scenario,Static,LightGBM,0.985528,0.968831,0.974000,0,4.697162,20000,195860
+binary,scenario,Periodic,LightGBM,0.986336,0.970619,0.976000,8,36.453110,20000,195860
+binary,scenario,Drift-triggered (DDM),LightGBM,0.985528,0.968831,0.974000,0,1.832348,20000,195860
+binary,scenario,Online SGD,SGD (log-loss),0.953997,0.901399,0.915000,0,0.349249,20000,195860
+category,time,Static,LightGBM,0.117109,0.197493,0.000000,0,3.350660,27000,195860
+category,time,Periodic,LightGBM,0.672871,0.420023,0.000000,8,114.265605,27000,195860
+category,time,Drift-triggered (DDM),LightGBM,0.822243,0.585301,0.076000,56,460.924749,27000,195860
+category,time,Online SGD,SGD (log-loss),0.979060,0.777735,0.186000,0,1.080765,27000,195860
+category,scenario,Static,LightGBM,0.205419,0.300123,0.135000,0,6.684922,20000,195860
+category,scenario,Periodic,LightGBM,0.837382,0.736048,0.175000,8,121.202576,20000,195860
+category,scenario,Drift-triggered (DDM),LightGBM,0.736563,0.691607,0.525000,3,21.756483,20000,195860
+category,scenario,Online SGD,SGD (log-loss),0.835682,0.664720,0.683000,0,1.345549,20000,195860

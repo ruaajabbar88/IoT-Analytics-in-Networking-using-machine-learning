@@ -1,0 +1,196 @@
+Section,Item,Metric,Reference,New,Diff,Status
+data,rows_raw,count,625783.000000,625783.000000,0.000000,OK
+data,duplicate_rows_removed,count,429555.000000,429555.000000,0.000000,OK
+data,rows_final,count,195860.000000,195860.000000,0.000000,OK
+data,n_features,count,67.000000,67.000000,0.000000,OK
+holdout binary,DecisionTree,Accuracy,0.984649,0.984615,-0.000034,OK
+holdout binary,DecisionTree,F1_macro,0.967301,0.967197,-0.000104,OK
+holdout binary,DecisionTree,MCC,0.934640,0.934445,-0.000195,OK
+holdout binary,GBDT,Accuracy,0.987185,0.987559,0.000374,OK
+holdout binary,GBDT,F1_macro,0.972406,0.973192,0.000786,OK
+holdout binary,GBDT,MCC,0.945087,0.946684,0.001597,OK
+holdout binary,GaussianNB,Accuracy,0.642976,0.642959,-0.000017,OK
+holdout binary,GaussianNB,F1_macro,0.585890,0.585852,-0.000038,OK
+holdout binary,GaussianNB,MCC,0.398811,0.398654,-0.000157,OK
+holdout binary,KNN,Accuracy,0.972889,0.971919,-0.000970,OK
+holdout binary,KNN,F1_macro,0.943513,0.941792,-0.001721,OK
+holdout binary,KNN,MCC,0.887233,0.883950,-0.003283,OK
+holdout binary,LogisticRegression,Accuracy,0.916964,0.916080,-0.000884,OK
+holdout binary,LogisticRegression,F1_macro,0.843450,0.841670,-0.001780,OK
+holdout binary,LogisticRegression,MCC,0.696205,0.692501,-0.003704,OK
+holdout binary,MLP,Accuracy,0.981756,0.981994,0.000238,OK
+holdout binary,MLP,F1_macro,0.960672,0.961438,0.000766,OK
+holdout binary,MLP,MCC,0.921650,0.923003,0.001353,OK
+holdout binary,RandomForest,Accuracy,0.983968,0.983832,-0.000136,OK
+holdout binary,RandomForest,F1_macro,0.965702,0.965429,-0.000273,OK
+holdout binary,RandomForest,MCC,0.931511,0.930955,-0.000556,OK
+cv binary,DecisionTree,Accuracy_mean,0.979660,0.979580,-0.000080,OK
+cv binary,DecisionTree,F1_macro_mean,0.957267,0.957225,-0.000042,OK
+cv binary,GBDT,Accuracy_mean,0.984260,0.984540,0.000280,OK
+cv binary,GBDT,F1_macro_mean,0.966327,0.966918,0.000591,OK
+cv binary,GaussianNB,Accuracy_mean,0.638400,0.637280,-0.001120,OK
+cv binary,GaussianNB,F1_macro_mean,0.582286,0.581417,-0.000869,OK
+cv binary,KNN,Accuracy_mean,0.972480,0.972500,0.000020,OK
+cv binary,KNN,F1_macro_mean,0.942558,0.942627,0.000069,OK
+cv binary,LogisticRegression,Accuracy_mean,0.904620,0.904200,-0.000420,OK
+cv binary,LogisticRegression,F1_macro_mean,0.829961,0.829468,-0.000493,OK
+cv binary,MLP,Accuracy_mean,0.979660,0.975900,-0.003760,OK
+cv binary,MLP,F1_macro_mean,0.956293,0.949237,-0.007056,OK
+cv binary,RandomForest,Accuracy_mean,0.982740,0.982760,0.000020,OK
+cv binary,RandomForest,F1_macro_mean,0.963301,0.963304,0.000003,OK
+holdout category,DecisionTree,Accuracy,0.860053,0.859543,-0.000510,OK
+holdout category,DecisionTree,F1_macro,0.722194,0.719816,-0.002378,OK
+holdout category,DecisionTree,MCC,0.749969,0.748734,-0.001235,OK
+holdout category,GBDT,Accuracy,0.887454,0.891317,0.003863,OK
+holdout category,GBDT,F1_macro,0.770666,0.776916,0.006250,OK
+holdout category,GBDT,MCC,0.798371,0.804911,0.006540,OK
+holdout category,GaussianNB,Accuracy,0.633514,0.632833,-0.000681,OK
+holdout category,GaussianNB,F1_macro,0.584002,0.582874,-0.001128,OK
+holdout category,GaussianNB,MCC,0.552767,0.552348,-0.000419,OK
+holdout category,KNN,Accuracy,0.834661,0.835393,0.000732,OK
+holdout category,KNN,F1_macro,0.745576,0.746130,0.000554,OK
+holdout category,KNN,MCC,0.737817,0.739075,0.001258,OK
+holdout category,LogisticRegression,Accuracy,0.746469,0.746741,0.000272,OK
+holdout category,LogisticRegression,F1_macro,0.655387,0.655198,-0.000189,OK
+holdout category,LogisticRegression,MCC,0.621219,0.622061,0.000842,OK
+holdout category,MLP,Accuracy,0.829368,0.832006,0.002638,OK
+holdout category,MLP,F1_macro,0.755762,0.757810,0.002048,OK
+holdout category,MLP,MCC,0.741730,0.744297,0.002567,OK
+holdout category,RandomForest,Accuracy,0.861738,0.861891,0.000153,OK
+holdout category,RandomForest,F1_macro,0.721604,0.721732,0.000128,OK
+holdout category,RandomForest,MCC,0.752230,0.752166,-0.000064,OK
+cv category,DecisionTree,Accuracy_mean,0.860063,0.857843,-0.002220,OK
+cv category,DecisionTree,F1_macro_mean,0.732837,0.728957,-0.003880,OK
+cv category,GBDT,Accuracy_mean,0.876842,0.879222,0.002380,OK
+cv category,GBDT,F1_macro_mean,0.750254,0.752263,0.002009,OK
+cv category,GaussianNB,Accuracy_mean,0.636467,0.635827,-0.000640,OK
+cv category,GaussianNB,F1_macro_mean,0.577704,0.575144,-0.002560,OK
+cv category,KNN,Accuracy_mean,0.838743,0.838963,0.000220,OK
+cv category,KNN,F1_macro_mean,0.741787,0.740963,-0.000824,OK
+cv category,LogisticRegression,Accuracy_mean,0.733705,0.735365,0.001660,OK
+cv category,LogisticRegression,F1_macro_mean,0.638904,0.639687,0.000783,OK
+cv category,MLP,Accuracy_mean,0.811404,0.815324,0.003920,OK
+cv category,MLP,F1_macro_mean,0.737620,0.741507,0.003887,OK
+cv category,RandomForest,Accuracy_mean,0.860643,0.859783,-0.000860,OK
+cv category,RandomForest,F1_macro_mean,0.727067,0.725557,-0.001510,OK
+holdout subcategory,DecisionTree,Accuracy,0.626757,0.626281,-0.000476,OK
+holdout subcategory,DecisionTree,F1_macro,0.480333,0.479340,-0.000993,OK
+holdout subcategory,DecisionTree,MCC,0.554697,0.554144,-0.000553,OK
+holdout subcategory,GBDT,Accuracy,0.659927,0.665901,0.005974,OK
+holdout subcategory,GBDT,F1_macro,0.528717,0.523864,-0.004853,OK
+holdout subcategory,GBDT,MCC,0.593496,0.598309,0.004813,OK
+holdout subcategory,GaussianNB,Accuracy,0.540165,0.539212,-0.000953,OK
+holdout subcategory,GaussianNB,F1_macro,0.377125,0.375652,-0.001473,OK
+holdout subcategory,GaussianNB,MCC,0.499754,0.498501,-0.001253,OK
+holdout subcategory,KNN,Accuracy,0.661357,0.661033,-0.000324,OK
+holdout subcategory,KNN,F1_macro,0.546805,0.546783,-0.000022,OK
+holdout subcategory,KNN,MCC,0.605043,0.604936,-0.000107,OK
+holdout subcategory,LogisticRegression,Accuracy,0.611764,0.611321,-0.000443,OK
+holdout subcategory,LogisticRegression,F1_macro,0.470353,0.475290,0.004937,OK
+holdout subcategory,LogisticRegression,MCC,0.539981,0.540266,0.000285,OK
+holdout subcategory,MLP,Accuracy,0.663722,0.663620,-0.000102,OK
+holdout subcategory,MLP,F1_macro,0.556136,0.557451,0.001315,OK
+holdout subcategory,MLP,MCC,0.613545,0.614826,0.001281,OK
+holdout subcategory,RandomForest,Accuracy,0.623404,0.623490,0.000086,OK
+holdout subcategory,RandomForest,F1_macro,0.465520,0.465918,0.000398,OK
+holdout subcategory,RandomForest,MCC,0.545857,0.545937,0.000080,OK
+cv subcategory,DecisionTree,Accuracy_mean,0.666600,0.664640,-0.001960,OK
+cv subcategory,DecisionTree,F1_macro_mean,0.529055,0.525454,-0.003601,OK
+cv subcategory,GBDT,Accuracy_mean,0.680020,0.685200,0.005180,OK
+cv subcategory,GBDT,F1_macro_mean,0.540459,0.545782,0.005323,OK
+cv subcategory,GaussianNB,Accuracy_mean,0.525140,0.525080,-0.000060,OK
+cv subcategory,GaussianNB,F1_macro_mean,0.361710,0.361686,-0.000024,OK
+cv subcategory,KNN,Accuracy_mean,0.665140,0.664160,-0.000980,OK
+cv subcategory,KNN,F1_macro_mean,0.550286,0.548620,-0.001666,OK
+cv subcategory,LogisticRegression,Accuracy_mean,0.603100,0.602300,-0.000800,OK
+cv subcategory,LogisticRegression,F1_macro_mean,0.469950,0.468129,-0.001821,OK
+cv subcategory,MLP,Accuracy_mean,0.658480,0.660560,0.002080,OK
+cv subcategory,MLP,F1_macro_mean,0.544094,0.551395,0.007301,OK
+cv subcategory,RandomForest,Accuracy_mean,0.662840,0.661420,-0.001420,OK
+cv subcategory,RandomForest,F1_macro_mean,0.519380,0.517509,-0.001871,OK
+leakage,binary | A: original-style (all leaks) | GBDT,Accuracy,1.000000,1.000000,0.000000,OK
+leakage,binary | A: original-style (all leaks) | GBDT,F1_macro,1.000000,1.000000,0.000000,OK
+leakage,binary | A: original-style (all leaks) | RandomForest,Accuracy,0.999778,0.999731,-0.000047,OK
+leakage,binary | A: original-style (all leaks) | RandomForest,F1_macro,0.999751,0.999697,-0.000054,OK
+leakage,binary | B + SMOTE before split | GBDT,Accuracy,0.986583,0.987893,0.001310,OK
+leakage,binary | B + SMOTE before split | GBDT,F1_macro,0.984856,0.986339,0.001483,OK
+leakage,binary | B + SMOTE before split | RandomForest,Accuracy,0.980167,0.980236,0.000069,OK
+leakage,binary | B + SMOTE before split | RandomForest,F1_macro,0.977539,0.977625,0.000086,OK
+leakage,binary | B + duplicates kept | GBDT,Accuracy,0.984746,0.985013,0.000267,OK
+leakage,binary | B + duplicates kept | GBDT,F1_macro,0.938153,0.939235,0.001082,OK
+leakage,binary | B + duplicates kept | RandomForest,Accuracy,0.983901,0.983746,-0.000155,OK
+leakage,binary | B + duplicates kept | RandomForest,F1_macro,0.934707,0.934353,-0.000354,OK
+leakage,binary | B + identifiers kept | GBDT,Accuracy,0.999976,1.000000,0.000024,OK
+leakage,binary | B + identifiers kept | GBDT,F1_macro,0.999906,1.000000,0.000094,OK
+leakage,binary | B + identifiers kept | RandomForest,Accuracy,0.999561,0.999487,-0.000074,OK
+leakage,binary | B + identifiers kept | RandomForest,F1_macro,0.998298,0.998013,-0.000285,OK
+leakage,binary | B: corrected | GBDT,Accuracy,0.984734,0.984919,0.000185,OK
+leakage,binary | B: corrected | GBDT,F1_macro,0.959217,0.959553,0.000336,OK
+leakage,binary | B: corrected | RandomForest,Accuracy,0.982467,0.982374,-0.000093,OK
+leakage,binary | B: corrected | RandomForest,F1_macro,0.953371,0.953198,-0.000173,OK
+leakage,category | A: original-style (all leaks) | GBDT,Accuracy,0.999900,0.999933,0.000033,OK
+leakage,category | A: original-style (all leaks) | GBDT,F1_macro,0.999893,0.999930,0.000037,OK
+leakage,category | A: original-style (all leaks) | RandomForest,Accuracy,0.999118,0.999174,0.000056,OK
+leakage,category | A: original-style (all leaks) | RandomForest,F1_macro,0.999173,0.999226,0.000053,OK
+leakage,category | B + SMOTE before split | GBDT,Accuracy,0.898153,0.904208,0.006055,OK
+leakage,category | B + SMOTE before split | GBDT,F1_macro,0.893155,0.899361,0.006206,OK
+leakage,category | B + SMOTE before split | RandomForest,Accuracy,0.874240,0.876805,0.002565,OK
+leakage,category | B + SMOTE before split | RandomForest,F1_macro,0.868350,0.871083,0.002733,OK
+leakage,category | B + duplicates kept | GBDT,Accuracy,0.858893,0.863362,0.004469,OK
+leakage,category | B + duplicates kept | GBDT,F1_macro,0.800699,0.803663,0.002964,OK
+leakage,category | B + duplicates kept | RandomForest,Accuracy,0.855624,0.855313,-0.000311,OK
+leakage,category | B + duplicates kept | RandomForest,F1_macro,0.791202,0.790213,-0.000989,OK
+leakage,category | B + identifiers kept | GBDT,Accuracy,0.999854,0.999902,0.000048,OK
+leakage,category | B + identifiers kept | GBDT,F1_macro,0.999721,0.999815,0.000094,OK
+leakage,category | B + identifiers kept | RandomForest,Accuracy,0.998047,0.997608,-0.000439,OK
+leakage,category | B + identifiers kept | RandomForest,F1_macro,0.997330,0.996702,-0.000628,OK
+leakage,category | B: corrected | GBDT,Accuracy,0.875555,0.878655,0.003100,OK
+leakage,category | B: corrected | GBDT,F1_macro,0.751621,0.751780,0.000159,OK
+leakage,category | B: corrected | RandomForest,Accuracy,0.856912,0.856912,0.000000,OK
+leakage,category | B: corrected | RandomForest,F1_macro,0.711342,0.711538,0.000196,OK
+features,DecisionTree | 3,F1_macro,0.965019,0.965177,0.000158,OK
+features,DecisionTree | 5,F1_macro,0.965577,0.966083,0.000506,OK
+features,DecisionTree | 10,F1_macro,0.967172,0.967429,0.000257,OK
+features,DecisionTree | 15,F1_macro,0.965917,0.967172,0.001255,OK
+features,DecisionTree | 20,F1_macro,0.966864,0.966844,-0.000020,OK
+features,DecisionTree | 30,F1_macro,0.966052,0.966876,0.000824,OK
+features,DecisionTree | 67,F1_macro,0.967674,0.967429,-0.000245,OK
+features,GBDT | 3,F1_macro,0.966987,0.964873,-0.002114,OK
+features,GBDT | 5,F1_macro,0.967418,0.969634,0.002216,OK
+features,GBDT | 10,F1_macro,0.971249,0.972796,0.001547,OK
+features,GBDT | 15,F1_macro,0.971529,0.972429,0.000900,OK
+features,GBDT | 20,F1_macro,0.972629,0.972973,0.000344,OK
+features,GBDT | 30,F1_macro,0.972814,0.973151,0.000337,OK
+features,GBDT | 67,F1_macro,0.973236,0.972940,-0.000296,OK
+stream,binary | scenario | Drift-triggered (DDM),Prequential_Accuracy,0.985471,0.985528,0.000057,OK
+stream,binary | scenario | Drift-triggered (DDM),Prequential_F1_macro,0.968718,0.968831,0.000113,OK
+stream,binary | scenario | Online SGD,Prequential_Accuracy,0.954202,0.953997,-0.000205,OK
+stream,binary | scenario | Online SGD,Prequential_F1_macro,0.901624,0.901399,-0.000225,OK
+stream,binary | scenario | Periodic,Prequential_Accuracy,0.986978,0.986336,-0.000642,OK
+stream,binary | scenario | Periodic,Prequential_F1_macro,0.971926,0.970619,-0.001307,OK
+stream,binary | scenario | Static,Prequential_Accuracy,0.985471,0.985528,0.000057,OK
+stream,binary | scenario | Static,Prequential_F1_macro,0.968718,0.968831,0.000113,OK
+stream,binary | time | Drift-triggered (DDM),Prequential_Accuracy,0.972095,0.974245,0.002150,OK
+stream,binary | time | Drift-triggered (DDM),Prequential_F1_macro,0.492925,0.493477,0.000552,OK
+stream,binary | time | Online SGD,Prequential_Accuracy,0.981274,0.981316,0.000042,OK
+stream,binary | time | Online SGD,Prequential_F1_macro,0.495274,0.495285,0.000011,OK
+stream,binary | time | Periodic,Prequential_Accuracy,0.903346,0.901907,-0.001439,OK
+stream,binary | time | Periodic,Prequential_F1_macro,0.474609,0.474212,-0.000397,OK
+stream,binary | time | Static,Prequential_Accuracy,0.117091,0.118755,0.001664,OK
+stream,binary | time | Static,Prequential_F1_macro,0.104818,0.106149,0.001331,OK
+stream,category | scenario | Drift-triggered (DDM),Prequential_Accuracy,0.804924,0.736563,-0.068361,DIFF
+stream,category | scenario | Drift-triggered (DDM),Prequential_F1_macro,0.729252,0.691607,-0.037645,DIFF
+stream,category | scenario | Online SGD,Prequential_Accuracy,0.835545,0.835682,0.000137,OK
+stream,category | scenario | Online SGD,Prequential_F1_macro,0.664640,0.664720,0.000080,OK
+stream,category | scenario | Periodic,Prequential_Accuracy,0.835403,0.837382,0.001979,OK
+stream,category | scenario | Periodic,Prequential_F1_macro,0.732657,0.736048,0.003391,OK
+stream,category | scenario | Static,Prequential_Accuracy,0.205101,0.205419,0.000318,OK
+stream,category | scenario | Static,Prequential_F1_macro,0.298882,0.300123,0.001241,OK
+stream,category | time | Drift-triggered (DDM),Prequential_Accuracy,0.828213,0.822243,-0.005970,OK
+stream,category | time | Drift-triggered (DDM),Prequential_F1_macro,0.600439,0.585301,-0.015138,DIFF
+stream,category | time | Online SGD,Prequential_Accuracy,0.979060,0.979060,0.000000,OK
+stream,category | time | Online SGD,Prequential_F1_macro,0.777735,0.777735,0.000000,OK
+stream,category | time | Periodic,Prequential_Accuracy,0.676057,0.672871,-0.003186,OK
+stream,category | time | Periodic,Prequential_F1_macro,0.420524,0.420023,-0.000501,OK
+stream,category | time | Static,Prequential_Accuracy,0.117091,0.117109,0.000018,OK
+stream,category | time | Static,Prequential_F1_macro,0.198858,0.197493,-0.001365,OK
