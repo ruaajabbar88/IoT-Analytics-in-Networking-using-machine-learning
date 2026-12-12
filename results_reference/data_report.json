@@ -1,0 +1,66 @@
+{
+  "rows_raw": 625783,
+  "cols_raw": 86,
+  "rows_with_nan_or_inf_removed": 368,
+  "constant_columns_removed": [
+    "Fwd_PSH_Flags",
+    "Fwd_URG_Flags",
+    "Fwd_Byts/b_Avg",
+    "Fwd_Pkts/b_Avg",
+    "Fwd_Blk_Rate_Avg",
+    "Bwd_Byts/b_Avg",
+    "Bwd_Pkts/b_Avg",
+    "Bwd_Blk_Rate_Avg",
+    "Init_Fwd_Win_Byts",
+    "Fwd_Seg_Size_Min"
+  ],
+  "duplicate_rows_removed": 429555,
+  "rows_with_identical_features_different_label": 60077,
+  "ambiguous_rows_per_task": {
+    "binary": 3956,
+    "category": 17646,
+    "subcategory": 60077
+  },
+  "rows_final": 195860,
+  "n_features": 67,
+  "dropped_identifier_columns": [
+    "Flow_ID",
+    "Src_IP",
+    "Dst_IP",
+    "Timestamp"
+  ],
+  "dropped_port_columns": [
+    "Src_Port",
+    "Dst_Port"
+  ],
+  "class_distribution": {
+    "binary": {
+      "Anomaly": 169053,
+      "Normal": 26807
+    },
+    "category": {
+      "Mirai": 125173,
+      "Normal": 26807,
+      "DoS": 20192,
+      "Scan": 13501,
+      "MITM ARP Spoofing": 10187
+    },
+    "subcategory": {
+      "Mirai-UDP Flooding": 62243,
+      "Mirai-Hostbruteforceg": 33913,
+      "Normal": 26807,
+      "DoS-Synflooding": 20192,
+      "Mirai-Ackflooding": 14577,
+      "Mirai-HTTP Flooding": 14440,
+      "MITM ARP Spoofing": 10187,
+      "Scan Port OS": 8652,
+      "Scan Hostport": 4849
+    }
+  },
+  "accuracy_ceiling_after_dedup": {
+    "binary": 0.9943,
+    "category": 0.9561,
+    "subcategory": 0.7955
+  },
+  "raw_exact_duplicates_including_identifiers": 164087
+}

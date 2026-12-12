@@ -1,0 +1,48 @@
+{
+  "gradient_boosting_used": "HistGB (LightGBM-style)",
+  "smote_implementation": "built-in (src/models.py)",
+  "cpu_count": 2,
+  "config": {
+    "backend": "sklearn",
+    "tasks": [
+      "binary",
+      "category",
+      "subcategory"
+    ],
+    "models": [
+      "GaussianNB",
+      "KNN",
+      "RandomForest",
+      "LightGBM",
+      "DecisionTree",
+      "LogisticRegression",
+      "MLP"
+    ],
+    "smote": true,
+    "smote_ratio": 0.5,
+    "knn_cap": 50000,
+    "cv_folds": 5,
+    "cv_sample": 50000,
+    "sample": null,
+    "leakage_sample": 150000,
+    "features_task": "binary",
+    "stream_tasks": [
+      "binary",
+      "category"
+    ],
+    "stream_modes": [
+      "time",
+      "scenario"
+    ],
+    "stream_max": 200000,
+    "stream_model": "LightGBM",
+    "init_window": 20000,
+    "chunk": 1000,
+    "retrain_every": 20000,
+    "slide_window": 50000,
+    "min_drift_window": 5000,
+    "memory_per_class": 2000
+  },
+  "command": "python run_all.py --data \"IoT Network Intrusion Dataset.csv\" --backend sklearn --out results",
+  "dataset_md5": "bd544510d4909a8da60a348faa4a50e9"
+}
