@@ -1,0 +1,7 @@
+Task,Split,Test_size,Test_vectors_seen_in_training,Accuracy,F1_macro,MCC,Min_class_recall,Min_recall_class,False_Alarm_Rate,Detection_Rate,Recall[Anomaly],Recall[Normal],Recall[DoS],Recall[MITM ARP Spoofing],Recall[Mirai],Recall[Scan],Recall[DoS-Synflooding],Recall[Mirai-Ackflooding],Recall[Mirai-HTTP Flooding],Recall[Mirai-Hostbruteforceg],Recall[Mirai-UDP Flooding],Recall[Scan Hostport],Recall[Scan Port OS]
+binary,Random stratified,58758,0.286429,0.987559,0.973192,0.946684,0.933350,Normal,0.066650,0.996155,0.996155,0.933350,,,,,,,,,,,
+binary,Grouped by feature vector,58710,0.000000,0.987821,0.973806,0.947695,0.943929,Normal,0.056071,0.994718,0.994718,0.943929,,,,,,,,,,,
+category,Random stratified,58758,0.286497,0.891317,0.776916,0.804911,0.386126,MITM ARP Spoofing,0.069137,0.996333,,0.930863,0.997524,0.386126,0.932360,0.654568,,,,,,,
+category,Grouped by feature vector,58930,0.000000,0.895622,0.789980,0.814140,0.419628,MITM ARP Spoofing,0.065600,0.996442,,0.934400,0.998204,0.419628,0.929960,0.705607,,,,,,,
+subcategory,Random stratified,58758,0.288182,0.665901,0.523864,0.598309,0.126915,Mirai-Ackflooding,0.069013,0.993966,,0.930987,,0.395615,,,0.997524,0.126915,0.130425,0.740908,0.773416,0.300344,0.327938
+subcategory,Grouped by feature vector,58685,0.000000,0.725092,0.607452,0.672610,0.376782,Scan Hostport,0.063342,0.995322,,0.936658,,0.439065,,,0.997673,0.413345,0.404955,0.766459,0.787491,0.376782,0.416218
